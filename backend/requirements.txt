@@ -2,7 +2,5 @@ flask
 flask-cors
 requests
 beautifulsoup4
-python-dotenv-
-nltk1
-scikit-learn
+python-dotenv
 openai
